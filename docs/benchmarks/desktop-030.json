@@ -1,0 +1,27 @@
+{
+  "version": "0.3.0",
+  "notes": 4000,
+  "links": 4000,
+  "tasks": 4000,
+  "snapshotJsonBytes": 36105444,
+  "noteTextBytes": 33003943,
+  "startupMs": 15809,
+  "noteHeapBytes": 42500012,
+  "graph": {
+    "openMs": 731,
+    "descendants": 16032,
+    "renderer": "svg",
+    "viewport": [
+      1440,
+      960
+    ],
+    "devicePixelRatio": 1,
+    "heapBytes": 47767920,
+    "filterMs": 63
+  },
+  "sourceBytes": 33003943,
+  "packaged": true,
+  "platform": "win32",
+  "node": "v24.22.2",
+  "date": "2026-12-17T18:52:50.802Z"
+}

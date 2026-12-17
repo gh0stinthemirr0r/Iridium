@@ -1,0 +1,25 @@
+node_modules/
+dist/
+release/
+test-results/
+*.log
+coverage/
+docs/*-audit.json
+.cache/
+*.tsbuildinfo
+
+# Local vaults, credentials and developer settings
+.iridium/
+.env
+.env.*
+!.env.example
+.npmrc
+*.key
+*.pem
+*.pfx
+*.p12
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

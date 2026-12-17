@@ -1,0 +1,29 @@
+{
+  "notes": 10000,
+  "coldOpenMs": 4383,
+  "reopenMs": 4142,
+  "coldCache": {
+    "diskHits": 0,
+    "parsed": 10000,
+    "available": true
+  },
+  "reopenedCache": {
+    "diskHits": 10000,
+    "parsed": 0,
+    "available": true
+  },
+  "saveAndReindexMs": 88,
+  "warmSaveSamplesMs": [
+    56,
+    52,
+    55,
+    52,
+    53
+  ],
+  "warmSaveMedianMs": 53,
+  "indexedNotes": 10000,
+  "resolvedLinks": 10000,
+  "platform": "win32",
+  "node": "v24.22.2",
+  "date": "2026-12-17T18:34:57.100Z"
+}

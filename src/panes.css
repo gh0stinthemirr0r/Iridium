@@ -1,0 +1,169 @@
+.pane-workspace {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+}
+.pane-grid {
+  flex: 1;
+  position: relative;
+  background: var(--background);
+}
+.pane-frame {
+  display: flex;
+  position: absolute;
+}
+.main-pane {
+  min-height: 0;
+  container-type: inline-size;
+  outline: none;
+}
+.pane-branch .pane-focused .tab.active {
+  border-top-color: var(--accent);
+}
+.pane-branch .pane-focused .tab.active > svg {
+  opacity: 1;
+}
+.pane-branch .pane-focused .tab-bar {
+  box-shadow: inset 0 2px 0 var(--selection);
+}
+.pane-target {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+.pane-divider {
+  position: absolute;
+  background: var(--rail);
+  touch-action: none;
+  user-select: none;
+}
+.pane-divider.pane-right {
+  cursor: col-resize;
+}
+.pane-divider.pane-down {
+  cursor: row-resize;
+}
+.pane-divider::before {
+  content: "";
+  position: absolute;
+  background: var(--faint);
+  border-radius: 3px;
+}
+.pane-divider.pane-right::before {
+  inset: calc(50% - 14px) 2px;
+}
+.pane-divider.pane-down::before {
+  inset: 2px calc(50% - 14px);
+}
+.pane-divider:hover,
+.pane-divider:active,
+.pane-divider:focus-visible {
+  outline: none;
+  background: var(--selection);
+}
+.pane-divider:hover::before,
+.pane-divider:active::before,
+.pane-divider:focus-visible::before {
+  background: var(--accent);
+}
+.tab:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: -2px;
+}
+@container (max-width: 610px) {
+  .tab-bar {
+    gap: 1px;
+    padding-right: 4px;
+  }
+  .tab-bar > button {
+    padding: 6px;
+  }
+  .tab {
+    min-width: 100px;
+    gap: 5px;
+    padding: 0 6px 4px 9px;
+  }
+  .tab > button {
+    margin-left: 0;
+  }
+  .note-toolbar {
+    padding: 0 8px;
+    height: 42px;
+  }
+  .breadcrumbs .breadcrumb-folder,
+  .breadcrumb-folder + svg {
+    display: none;
+  }
+  .note-tools,
+  .breadcrumbs {
+    gap: 2px;
+  }
+  .mode-switch {
+    margin: 0;
+    gap: 0;
+  }
+  .mode-switch button,
+  .note-tools > button {
+    padding: 5px;
+  }
+  .markdown-preview,
+  .mode-split .markdown-preview {
+    padding: 22px 24px 60px;
+  }
+  .markdown-preview h1 {
+    font-size: 1.55em;
+    margin-bottom: 16px;
+  }
+  .markdown-preview h2 {
+    margin-top: 22px;
+  }
+  .document-columns.mode-split {
+    flex-direction: column;
+  }
+  .mode-split .source-pane {
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .task-view .task-content {
+    padding: 22px 18px 60px;
+  }
+  .task-view .task-controls {
+    margin: 18px 0;
+  }
+  .task-view .task-controls button {
+    padding: 6px 8px;
+  }
+  .task-view .task-controls .search-field {
+    flex: 1;
+  }
+  .task-view .task-controls .search-field input {
+    width: 100%;
+  }
+  .graph-view .view-heading {
+    padding: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .canvas-top > span {
+    display: none;
+  }
+  .canvas-top > div {
+    overflow: auto;
+  }
+  .empty-workspace > div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+@container (max-width: 390px) {
+  .note-tools button[aria-label="Bookmark note"] {
+    display: none;
+  }
+  .tab-bar > button {
+    padding: 5px;
+  }
+  .markdown-preview {
+    padding: 20px 16px 50px;
+  }
+}

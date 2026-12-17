@@ -1,0 +1,49 @@
+{
+  "notes": 10000,
+  "coldOpenMs": 3913,
+  "reopenMs": 3576,
+  "coldCache": {
+    "diskHits": 0,
+    "parsed": 10000,
+    "available": true
+  },
+  "reopenedCache": {
+    "diskHits": 10000,
+    "parsed": 0,
+    "available": true
+  },
+  "searches": {
+    "metadata": {
+      "query": "file:\"Note 9999\"",
+      "ms": 23,
+      "returned": 1,
+      "more": false
+    },
+    "singleBodyMatch": {
+      "query": "content:\"An edit.\"",
+      "ms": 24,
+      "returned": 1,
+      "more": false
+    },
+    "manyBodyMatches": {
+      "query": "content:\"ordinary prose\"",
+      "ms": 112,
+      "returned": 200,
+      "more": true
+    }
+  },
+  "saveAndReindexMs": 59,
+  "warmSaveSamplesMs": [
+    43,
+    38,
+    47,
+    50,
+    46
+  ],
+  "warmSaveMedianMs": 46,
+  "indexedNotes": 10000,
+  "resolvedLinks": 10000,
+  "platform": "win32",
+  "node": "v24.22.2",
+  "date": "2026-12-17T19:03:46.600Z"
+}
